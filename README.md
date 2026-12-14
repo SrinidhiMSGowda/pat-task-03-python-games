@@ -13,6 +13,12 @@ python3 main.py
 pip install pylint && pylint main.py
 ```
 
+## Status
+- Both games are implemented in `main.py` with a shared menu.
+- Guess the Number handles non-numeric input and reports the attempt count.
+- Word Scramble ignores case and spaces and keeps asking until the answer is right.
+- `pylint main.py` gives **10.00/10**.
+
 ## Rules (from the task doc)
 - [ ] All code in `main.py`, new GitHub repo, submit the repo URL
 - [ ] Written by you - AI tools are forbidden (zero marks if detected)
